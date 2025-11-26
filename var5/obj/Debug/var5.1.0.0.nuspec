@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>var5</id>
+    <version>1.0.0</version>
+    <authors>var5</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="CsvHelper" version="33.1.0" exclude="Build,Analyzers" />
+        <dependency id="ScottPlot.WinForms" version="5.1.57" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Users\temik\source\repos\var5\var5\bin\Debug\net8.0-windows\var5.runtimeconfig.json" target="lib\net8.0-windows7.0\var5.runtimeconfig.json" />
+    <file src="C:\Users\temik\source\repos\var5\var5\bin\Debug\net8.0-windows\var5.dll" target="lib\net8.0-windows7.0\var5.dll" />
+  </files>
+</package>
